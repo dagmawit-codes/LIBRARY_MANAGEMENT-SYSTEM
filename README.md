@@ -74,3 +74,34 @@ CHECK SCREEN SHOTS SECTION I UPLOAD THA IMAGES IN IT.
 ### Error handling
 ![Duplicate ISBN](screenshots/duplicate-isbn.png)
 ![Duplicate email](screenshots/duplicate-email.png)
+
+
+questions from session
+1. what is the difference between a collection and document?
+  A collection is a group of documents.It is similar to a table in a relational database (SQL).
+               It stores multiple related documents.
+  A document is an individual record inside a collection.It stores data in key-value pairs.
+              Each document can contain different fields.
+2. what is the difference between a schema and model?
+A Schema defines the structure of a document in a MongoDB collection.
+It specifies:What fields a document should have, The data type of each field,Validation rules,Default values.
+A Model is created from a Schema. It allows us to interact with the MongoDB collection.
+We use a Model to:
+- Create new documents.
+- Find documents.
+- Update documents.
+- Delete documents.
+3.is unique a validator? what does it do?
+Yes! In Mongoose, unique is an option used to ensure that a field has unique values in a MongoDB collection.However, there is an important difference,
+unique is NOT a normal Mongoose validator. It creates a unique index in MongoDB.
+It prevents two documents from having the same value in a particular field, that's why it is unique.
+4. what is findBYId()return when nothing matches?
+In Mongoose, findById() returns null when no document matches the given ID
+5.which option return the up dated document and check the rules?
+  1. new: true
+   - Returns the updated document.
+   - Without it, Mongoose returns the old document by default.
+2. runValidators: true
+   - Checks the Schema validation rules during the update.
+   - Without it, update validators are disabled by default.
+
